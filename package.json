@@ -1,0 +1,16 @@
+{
+  "name": "math-learning-website",
+  "version": "1.0.0",
+  "description": "数学",
+  "scripts": {
+    "start": "node src/server.js"
+  },
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "http-server": "^14.1.1"
+  },
+  "dependencies": {
+    "express": "^5.1.0"
+  }
+}
